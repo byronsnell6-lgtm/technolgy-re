@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>London Daily Wire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <p>Monday Edition · London, UK</p>
+  </header>
+
+  <main class="layout">
+    <section class="hero card">
+      <span class="tag">Breaking</span>
+      <h1>London Newsroom</h1>
+      <p class="lead">
+        Your modern source for headlines, business, transport updates, culture, sport, and weather across Greater London.
+      </p>
+      <button id="refreshBtn">Refresh Headlines</button>
+    </section>
+
+    <section class="card">
+      <h2>Top Stories</h2>
+      <ul id="topStories"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Business</h2>
+      <ul id="businessStories"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Culture & Lifestyle</h2>
+      <ul id="cultureStories"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Sport</h2>
+      <ul id="sportStories"></ul>
+    </section>
+
+    <aside class="card weather">
+      <h2>Weather Snapshot</h2>
+      <p id="weatherSummary"></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>London Daily Wire · Independent Local Reporting</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
